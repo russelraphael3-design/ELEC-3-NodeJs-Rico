@@ -215,6 +215,108 @@ node index.js list
 6. Install the required dependencies if applicable.
 7. Run the corresponding JavaScript file using Node.js.
 
+
+# Set 2 – Node.js Activities
+
+**Name:** Raphael Russel T. Rico  
+**Section:** IV-BSIT-B  
+**Course:** ELEC-3 – Node.js
+
+## Overview
+
+Set 2 focuses on fundamental Node.js concepts, including creating HTTP servers, developing REST-style APIs, implementing middleware, and testing API endpoints using Postman.
+
+## Activities
+
+### N4 – Basic HTTP Server
+
+**Folder:** `n4-server`
+
+**Description:**
+
+A basic HTTP server built using Node.js and the built-in HTTP module. It serves different pages depending on the requested URL.
+
+**Features:**
+- Home Page (`/`)
+- About Page (`/about`)
+- Contact Page (`/contact`)
+- Custom 404 Page for unknown routes
+- HTTP status codes and HTML responses
+
+**Port:** 8000
+
+### N5 – REST-style API
+
+**Folder:** `n5-api`
+
+**Description:**
+
+A simple Student Management API developed using Node.js and the built-in HTTP module. It allows users to manage student records through different HTTP methods.
+
+**Features:**
+- Retrieve all students (GET)
+- Retrieve a student by ID (GET)
+- Add a new student (POST)
+- Update an existing student (PUT)
+- Delete a student (DELETE)
+- JSON responses and HTTP status codes
+
+**Port:** 8001
+
+### N6 – Middleware and API Testing
+
+**Folder:** `n6-middleware`
+
+**Description:**
+
+An extended version of the N5 Student Management API that implements custom middleware to handle request logging and JSON response headers.
+
+**Features:**
+- Custom Logger Middleware
+- JSON Response Middleware
+- HTTP method and URL logging
+- Date and time logging
+- Student CRUD operations
+- API endpoint testing using Postman
+
+**Port:** 8002
+
+## Technologies Used
+
+- Node.js
+- JavaScript
+- Built-in HTTP Module
+- JSON
+- Postman
+- Visual Studio Code
+
+## Folder Structure
+
+```text
+set2/
+│
+├── n4-server/
+│   ├── server.js
+│   ├── package.json
+│   └── screenshots/
+│
+├── n5-api/
+│   ├── server.js
+│   ├── package.json
+│   └── README.md
+│
+└── n6-middleware/
+    ├── server.js
+    ├── package.json
+    ├── README.md
+    ├── N6_answers.docx
+    └── screenshots/
+```
+
+## Learning Outcomes
+
+Through these activities, I gained practical experience in creating HTTP servers, handling client requests and server responses, developing REST-style APIs, implementing custom middleware, and testing API endpoints using Postman.
+
 ## Author
 
 **Raphael Russel T. Rico**
